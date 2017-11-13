@@ -21,6 +21,7 @@ Faktory.configure_worker do |config|
     chain.add SomeWorkerMiddleware
   end
 end
+```
 
 ### Client-side
 
@@ -41,7 +42,7 @@ end
 
 A worker middleware wraps the execution of a job; you can set up context-specific variables, specially handle some error cases or many other possible use cases.
 
-```
+```ruby
 class MyWorkerHook
   def call(worker_instance, job)
     puts "Before work"
