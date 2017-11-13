@@ -39,14 +39,14 @@ Here's a full, real-world example.  Say your app requires the current_user globa
 class PropagateCurrentUser
   def call(job, conn_pool)
     job['custom'] ||= {}
-    job['custom']['user_id'] = current_user.id
+    job['custom']['uid'] = current_user.id
     yield
   end
 end
 
 class RestoreCurrentUser
   def call(worker_instance, job)
-    uid = job.dig('custom', 'user_id')
+    uid = job.dig('custom', 'uid')
     current_user = User.find(uid) if uid
     yield
   end
