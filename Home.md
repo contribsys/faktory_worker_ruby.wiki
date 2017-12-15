@@ -8,6 +8,6 @@ You can point FWR to a custom Faktory location via the FAKTORY_URL environment v
 There is no way to customize the location via Ruby.  Here's an example URL for a Faktory server that requires both TLS and password authentication.
 
 ```
-FAKTORY_PROVIDER=FAKTORY_URL FAKTORY_URL=tcp+tls://:somepassword@faktory.example.com:7419 bundle exec faktory-worker
+FAKTORY_URL=tcp+tls://:somepassword@faktory.example.com:7419 bundle exec faktory-worker
 ```
 
