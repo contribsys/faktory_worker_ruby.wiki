@@ -1,6 +1,6 @@
-faktory_worker_ruby 0.8 supports ActiveJob, here's how to use it.
+faktory_worker_ruby 0.8 supports ActiveJob, here's how to use it.  This page assumes you already have a Faktory server installed and running locally.
 
-## 1. Install it
+## 1. Install the gem
 
 ```ruby
 # Gemfile
@@ -15,6 +15,7 @@ config.active_job.queue_adapter = :faktory
 ## 2. Define your ActiveJobs:
 
 ```ruby
+# app/jobs/some_job.rb
 class SomeJob < ApplicationJob
   faktory_options retry: 5
   queue_as :default
@@ -25,7 +26,7 @@ class SomeJob < ApplicationJob
 end
 ```
 
-Note you can use `faktory_options` to add any custom job options to control various Faktory features.
+Note you can use `faktory_options` to add custom job options to control various Faktory features.
 
 ## 3. Create a few jobs
 
