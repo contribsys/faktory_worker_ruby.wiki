@@ -1,5 +1,8 @@
 faktory_worker_ruby (aka FWR) is a similar package to Sidekiq: it provides a multi-threaded process which executes background jobs.
 
+* [[ActiveJob]]
+* [[Error Handling]]
+
 ## Configuration
 
 ### Faktory Location
