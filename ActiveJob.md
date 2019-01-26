@@ -38,7 +38,7 @@ $ bundle exec rails c
 ## 4. Start a Worker
 
 ```
-$ bundle exec faktory_worker
+$ bundle exec faktory-worker
 ```
 
 The worker process should perform that job and print out "Hello, World".  You've now got Faktory on Rails!
