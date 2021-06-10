@@ -1,6 +1,6 @@
 # Faktory::Job
 
-`Faktory::Job` is a module which provides an API very similar to the `Sidekiq::Worker` API.
+`Faktory::Job` is a module which provides an API very similar to the `Sidekiq::Worker` API. You include the module in every background job class.
 
 ```ruby
 class SomeJob
@@ -19,7 +19,7 @@ SomeJob.set(custom: { unique_for: nil }).perform_in(5.minutes, 1, 2, "bob")
 
 # Low-level Access
 
-`Faktory::Client` provides the low-level API for creating background jobs and accessing other Faktory commands.
+`Faktory::Client` provides a low-level API for creating background jobs and accessing other Faktory commands. You typically won't need to use this API unless you are doing something unusual.
 
 # Connecting
 
