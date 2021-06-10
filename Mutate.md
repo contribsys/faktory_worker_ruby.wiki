@@ -9,3 +9,5 @@ cl.discard(Faktory::RETRIES) do |filter|
   filter.matching("*uid:12345*"))
 end
 ```
+
+The argument to `matching` is a low-level regexp that Redis runs against every job payload; be careful it will match against the actual bytes of the JSON-serialized payload.
