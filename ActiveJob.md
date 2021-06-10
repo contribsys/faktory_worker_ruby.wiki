@@ -42,3 +42,9 @@ $ bundle exec faktory-worker
 ```
 
 The worker process should perform that job and print out "Hello, World".  You've now got Faktory on Rails!
+
+## Notes
+
+### Processing jobs outside ActiveJob 
+
+If you are going to enqueue jobs in Ruby, but process them in another language, you will face the following [problem](https://github.com/contribsys/faktory_worker_ruby/issues/57).
