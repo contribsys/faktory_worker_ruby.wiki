@@ -1,4 +1,4 @@
-faktory_worker_ruby 0.8 supports ActiveJob, here's how to use it.  This page assumes you already have a Faktory server installed and running locally.
+faktory_worker_ruby supports ActiveJob, here's how to use it.  This page assumes you already have a Faktory server installed and running locally.
 
 ## 1. Install the gem
 
