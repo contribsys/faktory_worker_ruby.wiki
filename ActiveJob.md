@@ -17,7 +17,7 @@ config.active_job.queue_adapter = :faktory
 ```ruby
 # app/jobs/some_job.rb
 class SomeJob < ApplicationJob
-  faktory_options retry: 5
+  faktory_options retry: 5, custom: { unique_for: 10.minutes.to_i }
   queue_as :default
 
   def perform(name)
@@ -26,7 +26,7 @@ class SomeJob < ApplicationJob
 end
 ```
 
-Note you can use `faktory_options` to add custom job options to control various Faktory features.
+Note the use of `faktory_options` to add custom job options to control various Faktory features.
 
 ## 3. Create a few jobs
 
@@ -47,4 +47,4 @@ The worker process should perform that job and print out "Hello, World".  You've
 
 ### Processing jobs outside ActiveJob 
 
-If you are going to enqueue jobs in Ruby, but process them in another language, you will face the following [problem](https://github.com/contribsys/faktory_worker_ruby/issues/57).
+If you are going to enqueue jobs in Ruby but process them in another language, I recommend sticking with the plain Faktory::Job API. ActiveJob is [designed for use by Rails only](https://github.com/contribsys/faktory_worker_ruby/issues/57).
