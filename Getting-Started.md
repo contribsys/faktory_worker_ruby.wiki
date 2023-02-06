@@ -43,11 +43,11 @@ Use `push(job_hash)` to push a job to Faktory. There's 3-4 required elements for
 
 ```ruby
 c.push({
-  "jobtype": "foo", 
-  "queue": "critical", 
-  "retry": 10, 
-  "args": [1, 2, "Some String"], 
-  "custom": { ... }
+  "jobtype" => "foo", 
+  "queue" => "critical", 
+  "retry" => 10, 
+  "args" => [1, 2, "Some String"], 
+  "custom" => { ... }
 })
 ```
 
