@@ -37,6 +37,21 @@ c = Faktory::Client.new
 c = Faktory::Client.new(debug: true) # logs any network protocol chatter
 ```
 
+This will create an open connection. Be sure to close it or use the `Faktory.server` helper:
+
+```ruby
+# good
+c = Faktory::Client.new
+result = begin
+  c.info
+ensure
+  c.close
+end
+
+# better
+result = Faktory.server { |c| c.info }
+```
+
 # Pushing a Job
 
 Use `push(job_hash)` to push a job to Faktory. There's 3-4 required elements for the hash. This is a good API to use if you are creating jobs to be processed by another language (e.g. python, go, node).
