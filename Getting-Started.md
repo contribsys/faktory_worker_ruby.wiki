@@ -37,7 +37,7 @@ c = Faktory::Client.new
 c = Faktory::Client.new(debug: true) # logs any network protocol chatter
 ```
 
-This will create an open connection. Be sure to close it or use the `Faktory.server` helper:
+This will create an open connection. Be sure to close it or use the `Faktory.server` helper which uses a connection pool internally so it will be much faster:
 
 ```ruby
 # good
